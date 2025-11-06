@@ -1,0 +1,59 @@
+body {
+font-family: Arial, sans-serif;
+margin: 20px;
+}
+.leave-page{
+    width: 260px;
+    background-color: rgb(0, 0, 0);
+    padding: 30px;
+    position: fixed;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 5;
+    display: none;
+    }
+    .leave-page>.leave-header{
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    padding-top: 5px;
+    box-shadow: 0px 1px 1px gray;
+    }
+    .leave-page>.leave-button{
+    width: 100%;
+    height: 60px;
+    padding-top: 10px;
+    text-align: center;
+    }
+    .leave-page>.leave-button a{
+    text-decoration: none;
+    }
+    .leave-page>.leave-button>a>button{
+    padding: 10px 20px;
+    background-color: blue;
+    border: none;
+    font-weight: 700;
+    color: white;
+    margin-top: 20px;
+    margin: 2px;
+    cursor: pointer;
+    transition: all 0.1s ease-in-out;
+    }
+    .leave-page>.leave-button>button:nth-child(2){
+    padding: 10px 20px;
+    background-color: red;
+    border: none;
+    font-weight: 700;
+    margin-top: 20px;
+    margin: 2px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.1s ease-in-out;
+    }
+    .leave-page>.leave-button button:hover{
+    opacity: 0.8;
+    }
